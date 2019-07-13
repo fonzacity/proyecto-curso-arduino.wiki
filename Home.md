@@ -16,23 +16,15 @@ La instalación consta de los siguientes sensores y actuadores:
 - Calefacción: Se simula mediante el encendido y apagado de un LED
 ## Justificación de la solución
 Los principales motivos para la elección de los materiales empleados en este proyecto son su versatilidad, la facilidad de compra, y su bajo precio. Son elementos todos ellos accesibles en cualquier tienda de electrónica o por internet.
- 
+## Software
+Se ha empleado el entorno de desarrollo IDE de Arduino, que gracias al core para el ESP8266 es compatible con este microcontrolador de la compañía china Espressif.
 ## Funcionamiento del sistema
-
-
-Justificación de la elección de la placa, medio de comunicación, componentes, sensores, etc…
-Justificación de la elección de librerías y documentación de su uso
-Justificación # del software usado
-Diagrama de flujo como documentación de firmware y luego su uso en la fase de testeo
-Lista de materiales, datasheet, enlaces y precios
-Presupuesto
-Cálculo de horas de trabajo
-Esquemáticos y otra documentación del montaje (Fritzing)
-Descripción del software utilizado
-Descripción herramientas utilizadas
-Descripción de los pasos y las diferentes fases de desarrollo
-Videos y demos
-Test realizados para comprobar las funcionalidades del proyecto (análisis funcional)
+## Librerías empleadas
+## Diagrama de flujo 
+## Esquema de montaje
+## Fases de desarrollo
+## Videos y demos
+## Test
 ## Presupuesto
 - ESP8266 ESP-12F ESP-12E WIFI CP2102 NodeMCU / 1.33 €
 - Sensor de temperatura y humedad KY-015 DHT-11 DHT1 / 0.73 €
